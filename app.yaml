@@ -1,0 +1,18 @@
+command:
+  - "python"
+  - "weather_mcp_server.py"
+
+resources:
+  - name: requirements
+    source:
+      path: ./requirements.txt
+
+# No secrets needed for Open-Meteo API (free, no key required)
+# If switching to WeatherAPI.com or another service that requires
+# an API key, add it here:
+#
+# env:
+#   - name: WEATHER_API_SECRET_SCOPE
+#     value: "weather"
+#   - name: WEATHER_API_SECRET_KEY
+#     value: "api-key"
